@@ -28,7 +28,7 @@ authors: [admin]
 tags: [research]
 
 # Is this a featured talk? (true/false)
-featured: true
+featured: false
 
 image:
   caption: 'Image credit: [Informs Annual Meeting 2022](https://meetings.informs.org/wordpress/indianapolis2022/)'

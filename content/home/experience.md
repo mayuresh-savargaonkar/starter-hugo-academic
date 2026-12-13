@@ -32,6 +32,7 @@ experience:
     description: |2-
         Building intelligent, reliable energy systems for large-scale EV charging.
 
+        * Leading the development of an end-to-end EV charging ecosystem for demand flexibility and energy management, from IEEE 2030.5 and UL 3141 standards to utility programs such as PG&E FlexConnect and intuitive user-facing controls.
         * Developing AI-driven charger health and anomaly prediction models.
         * Improving charging-curves prediction and energy-management decisions.
         * Advancing battery energy storage system (BESS) management algorithms.
