@@ -27,7 +27,7 @@ experience:
     company_url: 'https://www.electrifyamerica.com/'
     company_logo:
     location: Reston, Virginia
-    date_start: '2023-03-17'
+    date_start: '2025-03-17'
     date_end: ''
     description: |2-
         Building intelligent, reliable energy systems for large-scale EV charging.

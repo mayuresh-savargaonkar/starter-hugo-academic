@@ -1,0 +1,268 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[letterpaper,margin=0.55in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{parskip}
+
+\definecolor{heading}{HTML}{17324D}
+\definecolor{accent}{HTML}{2878A0}
+\definecolor{muted}{HTML}{53616D}
+
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{5pt}
+\setlist[itemize]{leftmargin=13pt,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\titleformat{\section}
+  {\large\bfseries\color{heading}}
+  {}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\newcommand{\role}[3]{%
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{1.75in}@{}}
+    {\bfseries #1} \hfill {\color{muted}#2} & {\small\color{muted}#3}
+  \end{tabularx}
+  \vspace{-1pt}
+}
+\newcommand{\project}[1]{\vspace{2pt}{\bfseries\color{accent}#1}}
+\newcommand{\pub}[1]{\item #1}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries\color{heading} MAYURESH SAVARGAONKAR, Ph.D.}\\[3pt]
+  {\small\bfseries\color{accent} Senior Systems Engineer \& Applied AI Researcher}\\[3pt]
+  {\small
+    +1 (313) 413-9171
+    \,\textcolor{accent}{$\mid$}\,
+    \href{mailto:mayuresh@umich.edu}{mayuresh@umich.edu}
+    \,\textcolor{accent}{$\mid$}\,
+    \href{https://www.linkedin.com/in/mayuresh-savargaonkar}{LinkedIn}
+    \,\textcolor{accent}{$\mid$}\,
+    \href{https://github.com/mayuresh-savargaonkar}{GitHub}
+    \,\textcolor{accent}{$\mid$}\,
+    \href{https://mayuresh-savargaonkar.github.io/}{Portfolio}
+    \,\textcolor{accent}{$\mid$}\,
+    \href{https://scholar.google.com/citations?user=vwMP9CcAAAAJ&hl=en}{Google Scholar}
+  }
+\end{center}
+
+\section{Profile}
+Industrial engineer working across EV charging systems, battery reliability, applied AI,
+safety-critical mobility, and energy infrastructure. Research and industry experience includes
+custom deep-learning architectures, Gaussian-process and Bayesian methods, explainable AI,
+autonomous-vehicle verification and validation, predictive maintenance, and EV-EVSE
+interoperability. Google Scholar: 272 citations, h-index 10, i10-index 10.
+
+\section{Education}
+\role{Ph.D., Industrial and Systems Engineering}{University of Michigan-Dearborn}{2019--2023}
+\vspace{-2pt}
+\textit{Dissertation:} Artificial Intelligence for Robust Predictive Analytics in Smart and Safe Mobility Technologies; GPA: 4.0
+
+\role{M.S., Industrial and Systems Engineering}{University of Michigan-Dearborn}{2016--2018}
+\vspace{-2pt}
+GPA: 4.0
+
+\role{B.E., Mechanical Engineering}{University of Pune, India}{2011--2015}
+\vspace{-2pt}
+GPA: 3.9
+
+\section{Research Interests}
+\begin{flushleft}
+Autonomous Vehicles \enspace$\bullet$\enspace
+Connected Mobility \enspace$\bullet$\enspace
+Synthetic Scenario Generation \enspace$\bullet$\enspace
+Explainable Artificial Intelligence \enspace$\bullet$\enspace
+Customized Deep Learning \enspace$\bullet$\enspace
+Spatio-Temporal Modeling \enspace$\bullet$\enspace
+Predictive Analytics \enspace$\bullet$\enspace
+Remaining Useful Life
+\end{flushleft}
+
+\section{Professional Experience}
+\role{Software Systems Engineer, Senior}{Electrify America, LLC}{Mar. 2025--Present}
+\textit{Reston, Virginia}
+\begin{itemize}
+  \item Lead development of an end-to-end EV charging ecosystem for demand flexibility and
+  energy management, from IEEE 2030.5 and UL 3141 standards to PG\&E FlexConnect and
+  user-facing controls.
+  \item Develop AI-driven charger-health and anomaly-prediction models.
+  \item Improve charging-curve prediction and energy-management decisions.
+  \item Advance battery energy storage system (BESS) management algorithms.
+  \item Apply systems engineering and data science to safety-critical charging operations.
+\end{itemize}
+
+\role{EV Infrastructure Reliability Engineer}{Idaho National Laboratory}{May 2023--Mar. 2025}
+\textit{Idaho Falls, Idaho}
+\begin{itemize}
+  \item Improved EV charging-infrastructure reliability and conducted EV-EVSE interoperability research.
+  \item Advanced ISO 15118 communication and OCPP/OCPI error-reporting capabilities.
+  \item Built customized deep-learning solutions for lithium-ion battery SOC, SOH, and RUL estimation.
+  \item Applied explainable AI to battery prognostics and diagnostics.
+\end{itemize}
+
+\role{Ph.D. Researcher}{University of Michigan-Dearborn}{Sep. 2019--Apr. 2023}
+\textit{Dearborn, Michigan}
+
+\project{Virtual Verification and Validation of Autonomous Vehicles}
+\begin{itemize}
+  \item Led an industry-sponsored project that uncovered more than 35 abstract unsafe scenarios;
+  some were later observed in real-world Waymo testing.
+  \item Used simulations and unsupervised learning to generate more than 20,000 complex scenarios
+  for accelerated safety-readiness evaluation.
+  \item Improved risky-situation realization in vehicle log data by more than 20\% using a random
+  forest regression model based on NHTSA and industry metrics.
+\end{itemize}
+\project{Artificial Intelligence for Connected and Automated Mobility}
+\begin{itemize}
+  \item Released VTrackIT, a self-driving dataset with more than 600 scenarios that integrates
+  infrastructure and pooled-vehicle information.
+  \item Formulated a trajectory-prediction algorithm integrating road-level V2V and V2I information,
+  increasing prediction accuracy by more than 50\%.
+  \item Built a web-based, on-demand scenario-generation interface for RGB, radar, LiDAR, depth,
+  and semantic-segmentation sensor data.
+  \item Integrated statistical post-processing that improved pretrained perception-network object
+  detection performance by more than 29\% without retraining.
+\end{itemize}
+\project{AI-Driven Battery Prognostics and Diagnostics}
+\begin{itemize}
+  \item Developed more than six data-driven battery models for online prognostics and diagnostics,
+  with more than 99\% accuracy.
+  \item Collaborated with three graduate students on spatio-temporal models for lithium-ion cell
+  manufacturing quality analysis.
+\end{itemize}
+\project{Bayesian Warranty Analytics}
+\begin{itemize}
+  \item Developed a Bayesian and unsupervised-clustering model that forecast Ford Motor Company's
+  warranty claims with 2\% error over 18 months.
+  \item Addressed warranty-data maturation and delivered uncertainty quantification.
+\end{itemize}
+
+\role{Research Intern}{Ford Motor Company}{Jun. 2021--Aug. 2021}
+\textit{Dearborn, Michigan}
+\begin{itemize}
+  \item Built a ROS-based Python library for software-in-loop and hardware-in-loop testing of L3+ ADAS features.
+  \item Developed a framework for corner-case realization within self-driving stacks.
+  \item Replicated Camera, LiDAR, and radar sensor outputs for real-time communication with driving policies.
+  \item Created OpenDRIVE maps for integration with the CARLA simulator.
+  \item Estimated to save more than 10,000 hours of real-world testing.
+\end{itemize}
+
+\role{Industrial Engineering Program Manager}{Production Modeling Corporation}{May 2017--May 2019}
+\textit{Dearborn, Michigan}
+\begin{itemize}
+  \item Conducted cost, value, and feasibility analysis for Stellantis, Ford, BMW, and Volvo laser/LiDAR scanning programs.
+  \item Reduced CAD modeling defects by more than 20\% using lean continuous-improvement practices.
+  \item Managed a team of six and used Agile methods for project coordination across the U.S., Mexico, and India,
+  saving more than 100 hours per month.
+  \item Created risk-mitigation plans and applied root-cause analysis using a 5-Why methodology.
+\end{itemize}
+
+\role{Assistant Systems Engineer}{Tata Consultancy Services}{Dec. 2015--Jul. 2016}
+\textit{Bangalore, India}
+\begin{itemize}
+  \item Assisted in DVP\&R and APQP activities, including DFMEA, PFMEA, control plans,
+  root-cause analysis, and GD\&T for the Rolls-Royce Trent XWB program.
+  \item Supported data capture and requirement analysis for an assistive-crutch prototype.
+\end{itemize}
+
+\section{Selected Publications}
+\begin{enumerate}[leftmargin=18pt,itemsep=1pt,topsep=2pt]
+  \pub{P. Thakur, E. Espinosa-Villatoro, M. Savargaonkar, et al.,
+  ``Heterogeneity Propagation and Surface Homogenization for Pouch-Cell-Sized Li Metal Anodes,''
+  \textit{Cell Reports Physical Science}, 7(11), 2026.}
+  \pub{J. Clifford, M. Savargaonkar, P. Rumsey, B. Varghese, J. Smart, C. Quinn,
+  ``Understanding EV Charging Pain Points Through Deep Learning Analysis,''
+  \textit{World Electric Vehicle Journal}, 16(11), 606, 2025.}
+  \pub{C. W. Quinn, S. Cardinali, J. Clifford, K. Houck, K. Moriarty, M. Savargaonkar, et al.,
+  ``Customer-Focused Key Performance Indicators for Electric Vehicle Charging,'' 2024.}
+  \pub{M. Savargaonkar, B. J. Varghese, K. Houck,
+  ``Implementation Guide for Minimum Required Error Codes in Electric Vehicle Charging Infrastructure,''
+  U.S. Department of Energy, 2023.}
+  \pub{W. Hassanieh, M. Savargaonkar, A. Chehade,
+  ``Orthogonal Autoencoders for Long-Term State-of-Charge Forecasting of Li-ion Battery Cells,''
+  2023 IEEE Transportation Electrification Conference \& Expo.}
+  \pub{M. Savargaonkar and A. Chehade, ``Optimal Bayesian Experimentation for Scenario Exploration
+  in Autonomous Vehicles,'' 2023. (Under review)}
+  \pub{M. Savargaonkar and A. Chehade, ``VTrackIT: A Synthetic Self-Driving Dataset with
+  Infrastructure and Pooled Vehicle Information,'' 2022. (Under review)}
+  \pub{M. Savargaonkar, A. Chehade, ``Uncorrelated Sparse Autoencoded LSTM for State-of-Charge
+  Estimations of Battery Cells,'' \textit{IEEE Transactions on Automation Science and Engineering}, 2022.}
+  \pub{M. Savargaonkar, A. Chehade, A. A. Hussein, ``A Novel Neural Network with Gaussian Process
+  Feedback for Modeling the State-of-Charge of Battery Cells,'' \textit{IEEE Transactions on Industry Applications}, 2022.}
+  \pub{A. Chehade, M. Savargaonkar, V. Krivstov, ``Conditional Gaussian Mixture Model for Warranty
+  Claims Forecasting,'' \textit{Reliability Engineering \& System Safety}, 2022.}
+  \pub{M. Savargaonkar, I. Oyewole, A. Chehade, ``Sparse Autoencoded Long Short-Term Memory Network
+  for State-of-Charge Estimations,'' 2021 IEEE Transportation Electrification Conference \& Expo.}
+  \pub{I. Oyewole, M. Savargaonkar, A. Chehade, Y. Kim, ``A Hybrid Long Short-Term Memory Network
+  for SOC Estimation of Li-ion Batteries,'' 2021 IEEE Transportation Electrification Conference \& Expo.}
+  \pub{M. Savargaonkar and A. Chehade, ``An Adaptive Deep Neural Network with Transfer Learning
+  for State-of-Charge Estimations of Battery Cells,'' 2020 IEEE Transportation Electrification Conference \& Expo.}
+  \pub{A. Kumbhar, M. Savargaonkar, M. Abouelenien, ``Keyword Extraction Performance Analysis,''
+  2019 IEEE Conference on Multimedia Information Processing and Retrieval.}
+\end{enumerate}
+
+\section{Patent}
+\begin{itemize}
+  \item A. Chehade, S. Kassar, M. V. Savargaonkar, V. Dubey, M. D. Malone, et al.,
+  ``Simulating Traffic Scenarios,'' U.S. Patent 12,515,653, 2026.
+\end{itemize}
+
+\section{Selected Presentations}
+\begin{itemize}
+  \item Importance of Infrastructure Information in the Development of AVs, 2022 INFORMS Annual Meeting.
+  \item A Synthetic Self-Driving Dataset with Infrastructure and Pooled Vehicle Information,
+  2022 INFORMS Annual Meeting, QSR Workshop.
+  \item DirectSim: A Platform for Virtual Verification and Validation of Autonomous Vehicles under ISO 21448,
+  2021 INFORMS Annual Meeting.
+  \item USAL: Uncorrelated Sparse Autoencoder with LSTM for State-of-Charge Estimations,
+  2021 INFORMS Annual Meeting.
+  \item A Cycle-based Recurrent Neural Network for SOC Estimation of Li-ion Battery Cells,
+  2020 IEEE Transportation Electrification Conference \& Expo.
+  \item Building Robustness in Vision Systems Using Effective Post-processing,
+  2020 IISE Annual Meeting, QCRE Workshop.
+\end{itemize}
+
+\section{Awards and Professional Service}
+\begin{itemize}
+  \item INFORMS Conference Travel Award; Dearborn Difference Maker, 2022;
+  IISE Student Chapter, Gold Award; IISE-QCRE Best Student Paper Finalist, 2020;
+  Graduate Student Scholarship (\$12,000); Distinguished Academic Performance, Gold Medal, University of Pune.
+  \item Member: INFORMS (QSR, DMDA), IISE (DAIS, QCRE), IEEE, Alpha Pi Mu.
+  \item President, IISE, University of Michigan-Dearborn Chapter; Treasurer, Alpha Pi Mu,
+  UM-Dearborn Chapter; Steward, Graduate Employees' Organization.
+  \item QSR Workshop Co-Chair, 2022 INFORMS Annual Meeting; Student Member, QSR Academic Subcommittee.
+  \item Reviewer for IEEE T-ASE (2021--2023), IEEE ITEC (2021--2023), and IEEE CASE (2021--2022).
+\end{itemize}
+
+\section{Technical Skills}
+\begin{tabular}[t]{@{}>{\bfseries\color{heading}\raggedright\arraybackslash}p{1.25in}@{\hspace{8pt}}>{\raggedright\arraybackslash}p{6.03in}@{}}
+Programming & Python, MATLAB, R, C++, ROS, TCP/IP, CAN, Simulink \\
+AI \& Analytics & Deep learning, computer vision, Bayesian methods, Gaussian processes,
+  explainable AI, transfer learning, RNN/LSTM, GAN/VAE, random forest, optimization \\
+Platforms & AWS, CARLA, Unreal Engine, SUMO, Git, Tableau, Docker, Linux \\
+Standards & ISO 15118, ISO 21448, ISO 26262, UL 3141, IEEE 2030.5, OCPP, OCPI \\
+Engineering & DVP\&R, APQP, DFMEA, PFMEA, GD\&T, CATIA V5, Inventor, ANSYS
+\end{tabular}
+
+\section{Professional References}
+\begin{tabularx}{\textwidth}{@{}XXX@{}}
+\textbf{Prof. Abdallah Chehade} &
+\textbf{Mr. John Smart} &
+\textbf{Mr. Steven Schwartz} \\
+University of Michigan-Dearborn &
+Idaho National Laboratory &
+Electrify America, LLC \\
+\href{mailto:achehade@umich.edu}{achehade@umich.edu} &
+\href{mailto:john.smart@inl.gov}{john.smart@inl.gov} &
+\href{mailto:steven.schwartz@electrifyamerica.com}{steven.schwartz@electrifyamerica.com}
+\end{tabularx}
+
+\end{document}

@@ -6,7 +6,7 @@ title: Mayuresh Savargaonkar, Ph.D.
 superuser: true
 
 # Role/position/tagline
-role: Systems Engineer & Researcher
+role: Senior Systems Engineer & Researcher
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -76,6 +76,6 @@ highlight_name: true
 
 I work at the intersection of **engineering, data science, and safety-critical mobility systems**. As a Ph.D. graduate in Industrial and Systems Engineering, I design models and validation approaches that turn complex, real-world data into reliable decisions for electric vehicle charging, battery systems, autonomous mobility, and energy infrastructure.
 
-My research spans custom deep-learning architectures, Gaussian processes and Bayesian methods, explainable AI, vehicle simulation, and infrastructure reliability. My Google Scholar profile reports **272 citations, an h-index of 10, and an i10-index of 10**. In industry, I apply the same systems mindset to charger health, energy management, EV communications, and predictive maintenance.
+My research spans custom deep-learning architectures, Gaussian processes and Bayesian methods, explainable AI, vehicle simulation, and infrastructure reliability. In industry, I apply the same systems mindset to charger health, energy management, EV communications, and predictive maintenance.
 
 ---
