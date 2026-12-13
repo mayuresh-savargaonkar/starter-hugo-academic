@@ -1,37 +1,36 @@
 ---
 # Display name
-title: Mayuresh Savargaonkar
+title: Mayuresh Savargaonkar, Ph.D.
 
 # Is this the primary user of the site?
 superuser: true
 
 # Role/position/tagline
-role: Ph.D.
+role: Systems Engineer & Researcher
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: Idaho National Lab
-    url: https://inl.gov/
+  - name: Electrify America, LLC
+    url: https://electrifyamerica.com/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include, verification and validation of modern systems, electric vehicle charging infrastructure, Li-ion battery prognostics using customized deep learning, and explainable AI.
+bio: Industrial engineer working at the intersection of EV charging systems, battery reliability, and applied AI. Ph.D. researcher with peer-reviewed work in Bayesian modeling, deep learning, autonomous-vehicle validation, and critical infrastructure reliability.
 
 # Interests to show in About widget
 interests:
-  - Electric and Connected Vehicles
-  - EV Charging Infrastructure
-  - Lithium-ion Batteries
-  - Explainable Artificial Intelligence
-  - Spatio-Temporal Modeling
-  - Customized Deep Learning
-  - Active Learning and Bayesian Design
-  - Autonomous Vehicle Simulation
+  - EV Charging Systems & Reliability
+  - Battery Health and Prognostics
+  - Applied AI and Deep Learning
+  - Bayesian Modeling and Uncertainty
+  - Verification and Validation of Safety-Critical Systems
+  - Autonomous and Connected Vehicles
+  - Energy and Infrastructure Analytics
 
 # Education to show in About widget
 education:
   courses:
     - course: Ph.D. in Industrial and Systems Engineering
-      institution: University of Michigan - Dearborn, USA
+      institution: University of Michigan, USA
       year: 2019-2023
     - course: M.S. Industrial Engineering
       institution: University of Michigan - Dearborn, USA
@@ -75,6 +74,8 @@ email: 'mayuresh@umich.edu'
 highlight_name: true
 ---
 
-As an industrial engineer, I have embarked on a remarkable journey spanning think tanks, academia, and industry. With an unwavering passion for the automotive domain, my expertise shines in the captivating realm of electric, automated, and connected mobility. Harnessing the power of cutting-edge technologies like machine learning, artificial intelligence, Bayesian methods, simulation tools, and the bedrock of engineering and physics, I take great delight in crafting ingenious solutions that propel the boundaries of modern transportation to new heights.
+I work at the intersection of **engineering, data science, and safety-critical mobility systems**. As a Ph.D. graduate in Industrial and Systems Engineering, I design models and validation approaches that turn complex, real-world data into reliable decisions for electric vehicle charging, battery systems, autonomous mobility, and energy infrastructure.
+
+My research spans custom deep-learning architectures, Gaussian processes and Bayesian methods, explainable AI, vehicle simulation, and infrastructure reliability. My Google Scholar profile reports **272 citations, an h-index of 10, and an i10-index of 10**. In industry, I apply the same systems mindset to charger health, energy management, EV communications, and predictive maintenance.
 
 ---

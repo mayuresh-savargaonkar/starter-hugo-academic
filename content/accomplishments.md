@@ -23,30 +23,46 @@ date_format: Jan 2006
 #   Leave other parameters empty if not required.
 #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
 item:
-  - certificate_url: https://www.coursera.org
+  - certificate_url: https://scholar.google.com/citations?user=vwMP9CcAAAAJ&hl=en
     date_end: ''
-    date_start: '2021-01-25'
-    description: ''
-    organization: Coursera
-    organization_url: https://www.coursera.org
-    title: Neural Networks and Deep Learning
-    url: ''
-  - certificate_url: https://www.edx.org
+    date_start: '2026-12-12'
+    description: 272 citations, h-index 10, and i10-index 10 across peer-reviewed and technical publications.
+    organization: Google Scholar
+    organization_url: https://scholar.google.com/citations?user=vwMP9CcAAAAJ&hl=en
+    title: 272 Google Scholar Citations
+    url: https://scholar.google.com/citations?user=vwMP9CcAAAAJ&hl=en
+  - certificate_url: https://deepblue.lib.umich.edu/handle/2027.42/175992
     date_end: ''
-    date_start: '2021-01-01'
-    description: Formulated informed blockchain models, hypotheses, and use cases.
-    organization: edX
-    organization_url: https://www.edx.org
-    title: Blockchain Fundamentals
-    url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
-  - certificate_url: https://www.datacamp.com
-    date_end: '2020-12-21'
-    date_start: '2020-07-01'
-    description: ''
-    organization: DataCamp
-    organization_url: https://www.datacamp.com
-    title: 'Object-Oriented Programming in R'
-    url: ''
+    date_start: '2023-04-26'
+    description: Doctoral dissertation on custom AI architectures combining Bayesian statistics and deep learning for predictive analytics.
+    organization: University of Michigan
+    organization_url: https://umich.edu/
+    title: Ph.D. in Industrial and Systems Engineering
+    url: https://deepblue.lib.umich.edu/handle/2027.42/175992
+  - certificate_url: https://doi.org/10.1109/TIA.2022.3170842
+    date_end: ''
+    date_start: '2022-04-27'
+    description: Developed a novel neural network with Gaussian-process feedback for lithium-ion battery state-of-charge estimation.
+    organization: IEEE Transactions on Industry Applications
+    organization_url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=28
+    title: IEEE Journal Publication
+    url: https://doi.org/10.1109/TIA.2022.3170842
+  - certificate_url: https://chargex.inl.gov/
+    date_end: ''
+    date_start: '2023-05-08'
+    description: Research on EV charging infrastructure reliability, EV-EVSE interoperability, OCPP/OCPI communication, and diagnostic analytics.
+    organization: Idaho National Laboratory
+    organization_url: https://inl.gov/
+    title: EV Infrastructure Reliability Research
+    url: https://chargex.inl.gov/
+  - certificate_url: https://vtrackit.irda.club
+    date_end: ''
+    date_start: '2022-07-15'
+    description: Released VTrackIt, a synthetic self-driving dataset with infrastructure and pooled-vehicle information.
+    organization: VTrackIt Research Project
+    organization_url: https://vtrackit.irda.club
+    title: Autonomous Mobility Dataset
+    url: https://vtrackit.irda.club
 
 design:
   columns: '2'

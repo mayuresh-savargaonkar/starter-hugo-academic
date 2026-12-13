@@ -9,8 +9,8 @@ headless: true
 # Order that this section appears on the page.
 weight: 30
 
-title: Experience Highlights
-subtitle:
+title: Experience
+subtitle: Building reliable electric mobility and energy systems from research to deployment
 
 # Date format for experience
 #   Refer to https://wowchemy.com/docs/customization/#date-format
@@ -22,7 +22,7 @@ date_format: Jan 2006
 #   Leave `date_end` empty if it's your current employer.
 #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
 experience:
-  - title: Software Systems Engineer
+  - title: Software Systems Engineer, Sr.
     company: Electrify America, LLC
     company_url: 'https://www.electrifyamerica.com/'
     company_logo:
@@ -30,12 +30,12 @@ experience:
     date_start: '2023-03-17'
     date_end: ''
     description: |2-
-        My top research projects include: 
-        
-        * Development of AI-driven charger health prediction models.
-        * Development of energy managment system.
-        * Prediction of EV charging curves.
-        * Advancing EA's BESS management algorithms.
+        Building intelligent, reliable energy systems for large-scale EV charging.
+
+        * Developing AI-driven charger health and anomaly prediction models.
+        * Improving charging-curves prediction and energy-management decisions.
+        * Advancing battery energy storage system (BESS) management algorithms.
+        * Applying systems engineering and data science to safety-critical charging operations.
 
   - title: Electric Vehicle Infrastructure Reliability Engineer
     company: Idaho National Laboratory

@@ -16,18 +16,30 @@ subtitle:
 # - Add/remove as many `feature` blocks below as you like.
 # - For available icons, see: https://wowchemy.com/docs/page-builder/#icons
 feature:
-  - description:
+  - description: Predictive models, batteries, and charging analytics
     icon: python
     icon_pack: fab
-    name: Python
-  - description:
-    icon: r-project
-    icon_pack: fab
-    name: R
-  - description:
-    icon: python
-    icon_pack: fab
-    name: AI
+    name: Python & AI
+  - description: Bayesian learning, Gaussian processes, and uncertainty
+    icon: chart-line
+    icon_pack: fas
+    name: Applied Statistics
+  - description: Charger health, reliability, OCPP, and EV-EVSE systems
+    icon: bolt
+    icon_pack: fas
+    name: EV Infrastructure
+  - description: SOC/SOH estimation and prognostics
+    icon: battery-three-quarters
+    icon_pack: fas
+    name: Battery Systems
+  - description: Virtual testing and safety-critical validation
+    icon: shield-alt
+    icon_pack: fas
+    name: Verification & Validation
+  - description: LiDAR, cameras, simulation, and sensor fusion
+    icon: robot
+    icon_pack: fas
+    name: Autonomous Mobility
 # Uncomment to use emoji icons.
 #- icon: ":smile:"
 #  icon_pack: "emoji"
